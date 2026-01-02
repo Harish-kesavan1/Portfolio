@@ -1,6 +1,6 @@
 import React from "react";
 import { Routes,  } from "react-router-dom";
-import Navbar from "./components/navbar";
+import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 // import Footer from "./components/footer";
 
